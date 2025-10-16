@@ -1,0 +1,19 @@
+@startuml
+title Arquitectura Frontend-Backend
+
+actor User as u
+
+component Frontend as f{
+    component "Presentation Layer" as PL
+}
+component Backend as b {
+    component "Data Access Layer" as DAL
+    component "Business Layer" as BL
+}
+database "Base de datos" as db
+DAL <--> db
+BL <--> DAL
+u <--> f : Interacción
+f <--> b : HTTP/S --  Restful API 
+
+@enduml

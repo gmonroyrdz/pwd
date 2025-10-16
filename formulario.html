@@ -1,0 +1,35 @@
+<html>
+<head>
+    <title>Formulario</title>
+</head>
+<body id="b">
+    <form action="/register" method="post" id="formulario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre" id="nombre" required>
+        <br>
+        <label for="nacimiento">Fecha de nacimiento:</label>
+        <input type="date" name="nacimiento" id="nacimiento">
+        <br>
+        <label for="sexo">Sexo:</label>
+        <br>
+        <input type="radio" name="sexo" id="sexo1" value="femenino"> Femenino
+        <input type="radio" name="sexo" id="sexo2" value="masculino"> Masculino
+        <br>
+        <label for="estatura">Estatura:</label>
+        <input type="number" name="estatura" id="estatura" min="0">
+        <br>
+        <label for="peso">Peso:</label>
+        <input type="number" name="peso" id="peso" min="0" max="400">
+        <br>
+        <label for="correo">Correo:</label>
+        <input type="email" name="correo" id="correo" pattern=".+@cua\.uam\.mx" required>
+        <br>
+        <label for="telefono">Teléfono:</label>
+        <input type="text" name="telefono" id="telefono" pattern="[0-9]{2}[-]*[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9]{2}">
+        <br>
+        <input type="button" value="Guardar" id="btn_guardar">
+
+        <script src="actions.js"></script>
+    </form>
+</body>
+</html>
